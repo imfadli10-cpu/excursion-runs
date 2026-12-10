@@ -1,0 +1,7 @@
+data/
+data_raw/
+output/*/cache/
+output/flow/np_cache*/
+*.log
+*_log*.txt
+.Rhistory
